@@ -8,7 +8,7 @@ Built with **FastAPI**, supports **asynchronous processing** via **Celery**, and
 
 ## Competition Result
 **Role:** Backend Team Lead  
-![](diploma/diploma.png)
+![](diploma/diploma_en.png)
 
 ---
 
